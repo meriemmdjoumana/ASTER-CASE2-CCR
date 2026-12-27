@@ -52,3 +52,4 @@ Après nettoyage des données invalides et identification des biais de mesure, l
 - `results/comparison_all.csv` : jeu de données intégré (Northbridge, Westhaven, Independent)
 - `results/ihc_summary.csv` & `results/figures/ihc_comparison.png`
 - `results/viability_summary.csv` & `results/figures/viability_comparison.png`
+Entre les deux laboratoires externes, **Westhaven apparaît globalement plus fiable que Northbridge** : ses mesures d'immunofluorescence concordent exactement avec notre vérification indépendante (`Independent`), et sa seule anomalie (`IHC_TRT_03.tif = 140.0 %`) est une erreur ponctuelle facilement détectable et corrigée. À l'inverse, l'anomalie de `Northbridge` en immunofluorescence (valeur figée à `25.99` sur les trois conditions) est systématique et rend ce jeu de données inexploitable sans nouvelle mesure à partir des images brutes.
